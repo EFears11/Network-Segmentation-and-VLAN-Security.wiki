@@ -12,7 +12,7 @@ This project is shows the design and implementation of a secure and segmented ne
 * Test and verify networks connect and all security measures are up and function
 
 
-Technology Stack: 
+# Technology Stack: 
 
 Technology                              Purpose 
 
