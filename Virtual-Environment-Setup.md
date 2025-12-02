@@ -21,16 +21,22 @@ Step 3- Configure pfSense VM networking (2 NICs)
   pfSense must have two network interfaces 
   * WAN (external)
   * LAN (internal)
+
+
 3.1- edit network settings
-     * select your **pfSense VM** - **click settings**
+
+
+     * select your **pfSense VM** - ****click settings****
      * then **Network**
+
+
 Adapter 1 (WAN) 
    * enable network adapter
    * attached to: NAT
    * purpose: provides Internet access for pfSense
 
 Adapter 2 (LAN)
-   Enable network adapter
-   Attached to: Internal network
-   Name: LAN
-   Purpose: isolated internal network for VLANs and client VMs
+   * Enable network adapter
+   * Attached to: Internal network
+   * Name: LAN
+   * Purpose: isolated internal network for VLANs and client VMs
