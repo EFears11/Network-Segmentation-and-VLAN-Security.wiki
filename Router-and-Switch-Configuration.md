@@ -30,4 +30,9 @@ Step 2 - assign NICs to VMs
 
 * WAN NIC: provide Internet access to all VLANs
 * LAN NIC: route traffic between VLANS based on firewall rules 
-* DHCP Server: assigns IP addresses to devices in each VLAN hello 
+* DHCP Server: assigns IP addresses to devices in each VLAN 
+
+4. Notes 
+* Keep VLAN IDs consistent between pfSense and VM NIC configs 
+* Always keep setting snapshots for easy roll back if something does not work 
+
