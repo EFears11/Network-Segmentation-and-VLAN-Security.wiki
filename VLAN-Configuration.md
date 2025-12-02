@@ -33,3 +33,14 @@ VLANs
 
 --click save and apply changes after each VLAN--
 
+3. Test VLANs 
+   * Connect a VM to each VLAN (Via VirtualBox Internal Network) 
+   * Assign DHCP or Static IP
+   * Ping the VLAN gateway from the VM to ensure connectivity 
+   * Confirm that VMs in different VLANs cannot talk unless firewall rules allow it 
+
+4. Notes 
+   * VLAN tagging must match between pfSense and virtual switches in VirtualBox 
+   * Keep VLAN IDs unique for each segment 
+   * VLAN 30 (Guest) will later be restricted with a captive portal  
+
