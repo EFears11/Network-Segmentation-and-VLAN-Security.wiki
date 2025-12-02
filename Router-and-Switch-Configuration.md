@@ -23,3 +23,11 @@ Step 2 - assign NICs to VMs
 
 2. pfSense VLAN and interface mapping
      * go to interfaces - assignments - VLANs
+     * ensure each VLAN interface is mapped to the LAN physical interface
+     * assign IP addresses for each VLAN 
+
+3. Router (pfSense) Role
+
+* WAN NIC: provide Internet access to all VLANs
+* LAN NIC: route traffic between VLANS based on firewall rules 
+* DHCP Server: assigns IP addresses to devices in each VLAN hello 
