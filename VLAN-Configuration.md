@@ -1,12 +1,12 @@
 Overview:
 This section explains the set up of our VLANs in our pfSense environment to segment the network into separate logical departments. VLANs improve security by isolating, traffic and limiting access between different devices.
 
-1. VLAN Goals
+# 1. VLAN Goals
   * VLAN:10 - corporate network- staff PCs and servers
   * VLAN:20 - IoT Devices- smart devices, sensors, test clients
   * VLAN:30- guess Wi-Fi- Internet-only access with captive portal
 
-2. Create.VLANs in pfSense 
+# 2. Create.VLANs in pfSense 
 
 
 step 1 - access pfSense web GUI
@@ -33,13 +33,13 @@ VLANs
 
 --click save and apply changes after each VLAN--
 
-3. Test VLANs 
+# 3. Test VLANs 
    * Connect a VM to each VLAN (Via VirtualBox Internal Network) 
    * Assign DHCP or Static IP
    * Ping the VLAN gateway from the VM to ensure connectivity 
    * Confirm that VMs in different VLANs cannot talk unless firewall rules allow it 
 
-4. Notes 
+# 4. Notes 
    * VLAN tagging must match between pfSense and virtual switches in VirtualBox 
    * Keep VLAN IDs unique for each segment 
    * VLAN 30 (Guest) will later be restricted with a captive portal  
