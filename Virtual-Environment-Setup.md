@@ -1,0 +1,1 @@
+This page walks you through our thought process and how we set up our virtual environment. 
