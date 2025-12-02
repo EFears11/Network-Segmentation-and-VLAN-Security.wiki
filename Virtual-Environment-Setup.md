@@ -26,8 +26,8 @@ Step 3- Configure pfSense VM networking (2 NICs)
 3.1- edit network settings
 
 
-     * select your **pfSense VM** - ****click settings****
-     * then **Network**
+     * select your pfSense VM - click settings
+     * then Network
 
 
 Adapter 1 (WAN) 
