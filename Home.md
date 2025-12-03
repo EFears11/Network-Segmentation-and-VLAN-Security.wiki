@@ -37,5 +37,6 @@ Links to other pages
 [Firewall Rules and Inter‐VLAN Security](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/Firewall-Rules-and-Inter%E2%80%90VLAN-Security)
 
 
+[IDS IPS configuration (Snort Suricata)](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/IDS-IPS-configuration-(Snort-Suricata))
 
 
