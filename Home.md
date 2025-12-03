@@ -34,6 +34,8 @@ Links to other pages
 
 [Captive Portal for Guest VLAN](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/Captive-Portal-for-Guest-VLAN)
 
+[Firewall Rules and Inter‐VLAN Security](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/Firewall-Rules-and-Inter%E2%80%90VLAN-Security)
+
 
 
 
