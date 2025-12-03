@@ -39,4 +39,6 @@ Links to other pages
 
 [IDS IPS configuration (Snort Suricata)](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/IDS-IPS-configuration-(Snort-Suricata))
 
+[Router and Switch Configuration](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/Router-and-Switch-Configuration)
+
 
