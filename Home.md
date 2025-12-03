@@ -43,4 +43,6 @@ Links to other pages
 
 [Router and Switch Configuration](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/Router-and-Switch-Configuration)
 
+[VLAN Configuration](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/VLAN-Configuration)
+
 
