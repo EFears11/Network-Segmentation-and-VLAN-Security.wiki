@@ -30,4 +30,6 @@ Technology                              Purpose
 <img width="818" height="373" alt="Screenshot 2025-12-01 at 1 26 47 PM" src="https://github.com/user-attachments/assets/15f9c69b-f784-45c4-ae43-d30f071d6c3d" />
 
 
+Links to other pages 
+
 
