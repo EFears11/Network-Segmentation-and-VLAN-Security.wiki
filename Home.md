@@ -1,7 +1,31 @@
 Welcome to the Segmented Network Security Project wiki!
 
-Overview: 
-This project is shows the design and implementation of a secure and segmented network using an all virtual environment. 
+Project Overview: 
+This project demonstrates how we designed and implemented securing and segmenting networks using pfSense and it's central firewall/router. This project is fully virtualized, using virtual box and other virtual machines as clients to simulate different type of devices and end users. 
+
+The networks include three VLANs: 
+
+1. Corporate VLAN- trusted internal network for employees.
+2. IoT VLAN - restricted devices like smart cameras or appliances
+3. Guest VLAN - untrusted users with controlled Internet access via captive portal.
+
+Project also incorporate:
+
+* Firewall rules to enforce segmentation
+* IDS/IPS (Snort/Surucata) to detect suspicious activity
+* DHCP services for automatic IP assignments
+* Captive portal for guest access control
+
+
+# Project Purpose:
+The purpose of this project is to simulate real world enterprise network security practices in a fully virtualized environment with the intent to learn network segmentation, access control, firewall and security and intrusion detection and prevention on a deeper level. 
+
+# Chapters In Use:
+There is a chapters we chose to use in this project where, Chapters: 
+
+* 8 (Assessments/Defenses)
+* 9 (Appliances)
+* 11 (Wireless)
 
 # Learned skills will include:
 * Deploying a pfSense firewall as the central security gateway 
@@ -11,6 +35,7 @@ This project is shows the design and implementation of a secure and segmented ne
 * Make a captive portal for the Guest network access 
 * Test and verify networks connect and all security measures are up and function
 
+-- this project is completely virtual - all work is done using virtual box and no physical hardware is required. --
 
 # Technology Stack: 
 
@@ -30,19 +55,26 @@ Technology                              Purpose
 <img width="818" height="373" alt="Screenshot 2025-12-01 at 1 26 47 PM" src="https://github.com/user-attachments/assets/15f9c69b-f784-45c4-ae43-d30f071d6c3d" />
 
 
-Links to other pages 
+Navigation 
 
+# 1. Virtual Environment Setup
 [Virtual Environment Setup](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/Virtual-Environment-Setup)
 
-[Captive Portal for Guest VLAN](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/Captive-Portal-for-Guest-VLAN)
+# 2. VLAN Configuration
+[VLAN Configuration](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/VLAN-Configuration)
 
-[Firewall Rules and Inter‐VLAN Security](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/Firewall-Rules-and-Inter%E2%80%90VLAN-Security)
+# 3. Firewall Rules and Inter-VLAN Security
+ [Firewall Rules and Inter‐VLAN Security](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/Firewall-Rules-and-Inter%E2%80%90VLAN-Security)
 
-
+# 4. IDS/IPS Configuration (Snort or Suricata)
 [IDS IPS configuration (Snort Suricata)](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/IDS-IPS-configuration-(Snort-Suricata))
 
+# 5. Captive Portal for Guest VLAN
+[Captive Portal for Guest VLAN](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/Captive-Portal-for-Guest-VLAN)
+
+
+# 6. Router and Switch Configuration
 [Router and Switch Configuration](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/Router-and-Switch-Configuration)
 
-[VLAN Configuration](https://github.com/EFears11/Network-Segmentation-and-VLAN-Security/wiki/VLAN-Configuration)
 
 
