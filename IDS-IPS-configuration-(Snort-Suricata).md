@@ -53,4 +53,8 @@ VLAN 20 and 30 will be set to IDS
 
 VLAN 10 will be set to IPS 
 
+
+<img width="509" height="445" alt="Sucrita Interface" src="https://github.com/user-attachments/assets/19f919bb-16a3-498e-925a-a1a12d53197c" />
+
+
  
