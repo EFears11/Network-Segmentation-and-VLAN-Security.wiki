@@ -9,6 +9,9 @@ This section explains the set up of our VLANs in our pfSense environment to segm
 # 2. Create.VLANs in pfSense 
 
 
+<img width="511" height="448" alt="Combined Interfaces" src="https://github.com/user-attachments/assets/fdf95db3-4f45-4d76-9471-8ae0eed2bcb9" />
+
+
 step 1 - access pfSense web GUI
    * open a browser on a host PC
    * navigate to the LAN IP of pfSense
