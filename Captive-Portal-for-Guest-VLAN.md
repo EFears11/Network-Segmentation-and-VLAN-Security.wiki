@@ -31,3 +31,5 @@ In new zone enable
 * Idle timeout 
 * Hard timeout 
 * Authentication mode 
+
+<img width="509" height="446" alt="GuestVM CapPort" src="https://github.com/user-attachments/assets/eac35ffc-ddcd-4e99-8458-0cb92fc0a635" />
