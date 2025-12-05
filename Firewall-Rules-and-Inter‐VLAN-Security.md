@@ -40,6 +40,8 @@ VLAN 30- Guest Network
 
 Rule 1: allow access to pfSense 
 
+<img width="509" height="443" alt="Firewall alert corpo" src="https://github.com/user-attachments/assets/a0311952-55db-4b74-8607-5d1867af4b96" />
+
 
 * interface: VLAN 10 
 * action: Pass 
@@ -91,6 +93,9 @@ Rule 3: Allow IoT - Internet
 * destination: Any 
 * description: allow Internet
 
+<img width="512" height="442" alt="Firewall alert vlan20" src="https://github.com/user-attachments/assets/ce7d2a1f-abef-467f-af53-bdd62670f2e1" />
+
+
 # VLAN 30 - guest network
 
 Rule 1: Block access to all LAN/VLAN network
@@ -117,9 +122,19 @@ Rule 3: Allow guest - Internet
 * destination: Any 
 * description: allow Internet
 
+<img width="509" height="447" alt="Firewall alert vlan30" src="https://github.com/user-attachments/assets/ddb71be8-20d2-44ae-8f93-c1a51447d4c2" />
+
 
 # Captive portal
 * terms of use
 * Login page
 * Guest login time
 * Restrictions
+
+
+
+
+
+
+
+
