@@ -41,3 +41,12 @@ Adapter 2 (LAN)
    * Attached to: Internal network
    * Name: LAN
    * Purpose: isolated internal network for VLANs and client VMs
+
+
+<img width="581" height="360" alt="Pf set Corpo" src="https://github.com/user-attachments/assets/3a0a55fa-0ed0-47a6-816b-974508b2e714" />
+
+<img width="584" height="348" alt="Pf set Guest" src="https://github.com/user-attachments/assets/1abfde22-9d54-4f24-a239-01279eff7e82" />
+
+<img width="584" height="356" alt="Pf set IoT" src="https://github.com/user-attachments/assets/ba4bd378-22d4-4f50-bc0d-e279eb0d71ac" />
+
+<img width="586" height="352" alt="Pf set NAT" src="https://github.com/user-attachments/assets/c559928e-1825-4898-b107-6a8e66f08de4" />
