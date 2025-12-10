@@ -23,9 +23,17 @@ The purpose of this project is to simulate real world enterprise network securit
 # Chapters In Use:
 There is a chapters we chose to use in this project where, Chapters: 
 
-* 8 (Assessments/Defenses)
-* 9 (Appliances)
-* 11 (Wireless)
+* 8 (Assessments/Defenses)-​
+
+"This module begins a study of network attacks and defenses"​
+
+* 9 (Network Security Appliances and Tech)-​
+
+"This Module explores network security/How to build a secure​ network"​
+
+* 11 (Wireless Network Security)-​
+
+"This module explores wireless network security"​
 
 # Learned skills will include:
 * Deploying a pfSense firewall as the central security gateway 
